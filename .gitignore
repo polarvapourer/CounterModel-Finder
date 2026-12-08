@@ -16,3 +16,5 @@ out/
 target/
 dist/
 *.log
+build/
+*.spec
