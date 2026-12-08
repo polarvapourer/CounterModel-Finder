@@ -75,6 +75,10 @@ python -m unittest -v
 
 The tests use invented examples only.
 
+## License
+
+See [LICENSE](https://github.com/polarvapourer/CounterModel-Finder/blob/main/LICENSE).
+
 ## Refrences
 
 Gao, Y. and Si, X. (2026). Tracepiler: Reasoning traces as programs: A language and checked verdicts for natural-language reasoning. arXiv. Available at: [Tracepiler: Reasoning traces as programs: A language and checked verdicts for natural-language reasoning Paper](https://arxiv.org/abs/2612.05963v1) .
