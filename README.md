@@ -4,6 +4,11 @@ A small command-line program that checks whether a conclusion follows from a set
 
 Python standard library only. No network access, no accounts, no API keys.
 
+## Download
+
+- [Download CounterModel-Finder.exe (v1.0.0, Windows)](https://github.com/polarvapourer/CounterModel-Finder/releases/download/v1.0.0/CounterModel-Finder.exe)
+- [Latest release](https://github.com/polarvapourer/CounterModel-Finder/releases/latest)
+
 ## Requirements
 
 Python 3.9 or newer.
